@@ -12,6 +12,7 @@ Mentions = how often the word appears in the book (a rough relevance signal).
 | ★★ | تاریخ هنر ایران، ج۴: عصر هخامنشی | History of Iranian Art vol. 4: Achaemenid | 423 | 40 | 103 | 3 | Objects, clothes, seals, buildings: how things looked | culture, writer |
 | ★★ | اسطوره‌شناسی ایزدان ایرانی | Mythology of Iranian Deities | 584 | 56 | 5 | 10 | What Persians/Medes believed; contrast with Babylon | culture, historian (Iran) |
 | ★★ | جامعه‌شناسی جوک و خنده (اندیشه‌سرا، ۱۳۸۵) | Sociology of Joke and Laughter | 412 | 1 | 1 | 0 | How Iranian humor works → style guide | craft-analyst (persian), writer |
+| ★★ | خردنامه، ج۵: نوشتارهایی درباره‌ی ادبیات | Kheradnameh vol. 5: Essays on Literature | 359 | 6 | 2 | 0 | Vakili on literature, story and Persian prose (606× «داستان/رمان») → style guide | craft-analyst (persian), writer |
 | ★ | اسطوره‌شناسی پهلوانان ایرانی | Mythology of Iranian Heroes | 613 | 30 | 57 | 3 | Hero patterns; how Iranians imagine heroes → our "unnamed hero" | craft-analyst, plotter |
 | ★ | خردنامه، ج۱: زروان و هویت ایرانی | Kheradnameh: Zurvan and Iranian Identity | 416 | 14 | 11 | 2 | Time and identity: theme of "year zero" | plotter, craft-analyst |
 | ★ | فضای ایرانی | Persian Space | 472 | 18 | 17 | 0 | Iranian idea of space, house, city → places and scenes | culture, writer |

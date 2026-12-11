@@ -29,3 +29,15 @@ Answer in any language, short or long. Skip any. · به هر زبانی، کو�
 
 ## Free space · فضای آزاد
 Write anything: ideas, scenes, sentences, feelings. · هر چیزی: ایده، صحنه، جمله، حس.
+
+---
+# Answers (interview, 2026-12-11)
+## Round 1 · History
+1. **Who makes history:** People create and steer history through their choices, way of living, actions, beliefs, even their fears. · مردم تاریخ را می‌سازند و هدایت می‌کنند: با انتخاب‌ها، سبک زندگی، کارها، باورها و حتی ترس‌هایشان.
+2. **Cyrus — yes:** brave · Iranian mindset · smart (more than religious) · excellent manager (more than a king) · a genius (more than a good man).
+   **Cyrus — no:** religious figure · just "a king" · "a good man". · کوروش: دلیر، با ذهنیت ایرانی، زیرک نه دین‌مدار، مدیری عالی نه صرفاً پادشاه، نابغه نه آدم خوب.
+3. **Nabonidus:** No fixed view — "he was part of the history." → Show him from the sources, no villain/victim framing. · دیدگاه ثابتی ندارد؛ نبونئید را بر اساس منابع و بدون قضاوت نشان دهیم.
+## Round 2 · Iran and power
+4. **Babylonian priests who welcomed Cyrus:** smart, and also survivors. · زیرک بودند و بازمانده.
+5. **Dark side of Iranian culture:** author asked for help → options proposed in interview (pending choice).
+6. **Bright side:** Iranshahr — the shared cultural "plate" of Iran and all its neighbors; the connections between peoples; Iran as a cradle of civilization. · ایرانشهر: همه‌ی کشورهای همسایه در یک سفره‌ی فرهنگی؛ پیوندها؛ ایران گهواره‌ی تمدن.
