@@ -1,0 +1,11 @@
+# decisions-log
+
+Each entry: Farsi + English summary · label [سند]/[استنباط]/[خیال] · source (book + page).
+
+| Date | Decision | By |
+|---|---|---|
+| 2026-12-11 | Agents reusable for other stories; GitHub repo + copy in project | Author |
+| 2026-12-11 | Rich footnotes: 15–20+ per chapter | Author |
+| 2026-12-11 | English edition added (translator-en + editor-en) | Author |
+| 2026-12-11 | Lead history source: Vakili «کوروش رهایی‌بخش», compared with others | Author |
+| 2026-12-11 | Data in any language; bible readable in Farsi + English | Author |
