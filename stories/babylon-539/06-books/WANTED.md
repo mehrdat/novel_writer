@@ -5,11 +5,11 @@ Drop files here (PDF or photos). Name: `Author - Title.pdf`.
 ## Iranian scholars · پژوهشگران ایرانی
 | P | Book | Why | Agent |
 |---|---|---|---|
-| 🔴 LEAD | شروین وکیلی، «کوروش رهایی‌بخش» | Lead source on Cyrus and Babylon (author's choice) | historian, plotter |
+| ✅ LEAD | شروین وکیلی، «کوروش رهایی‌بخش» (received) | Lead source on Cyrus and Babylon (author's choice) | historian, plotter |
 | 🔴 | عبدالمجید ارفعی، «فرمان کوروش بزرگ» (۱۳۸۹) | Cyrus Cylinder translated into Farsi directly from Akkadian | linguist, historian |
 | 🟡 | ع. شاپور شهبازی، «کوروش بزرگ» (۱۳۴۹) | Classic Iranian biography of Cyrus | historian |
 | 🟡 | Touraj Daryaee (ed.), *The Oxford Handbook of Iranian History* (2012) | Achaemenid chapters, Iranian view | historian |
-| 🟡 | شروین وکیلی، «جامعه‌شناسی جوک و خنده» | Iranian humor, for the style guide | craft-analyst |
+| ✅ | شروین وکیلی، «جامعه‌شناسی جوک و خنده» (received) | Iranian humor, for the style guide | craft-analyst |
 | ⚪ | حسن پیرنیا، «ایران باستان» | Old (1930s) and dated; used only to see how Iranians told this story | craft-analyst, fact-checker |
 
 ## Sources and international scholarship · منابع و پژوهش جهانی

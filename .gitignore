@@ -1,0 +1,4 @@
+# Books stay local (copyright, size)
+stories/*/06-books/**/*.pdf
+stories/*/06-books/text/
+stories/*/06-books/*.txt

@@ -35,3 +35,6 @@ Drop files here (PDF or photos). Name: `Author - Title.pdf`.
 | ⚪ | Herodotus Book 1, Xenophon *Cyropaedia*, Bible (Isaiah 40–55, Daniel 5, Ezra 1) | Later legends: only "what people said" | fact-checker |
 
 Agents add more rows here when they need a book.
+
+## Received
+See `06-books/BOOKS.md` — 10 Vakili books, lead: «کوروش رهایی‌بخش».
