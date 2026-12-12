@@ -60,3 +60,6 @@ Write anything: ideas, scenes, sentences, feelings. · هر چیزی: ایده،
 18. **Never:** never show Iranians as bad or lower. People (and kings) do bad things, but the message is: **people ran history, and that was good.**
 - **Balance:** weight goes to the IRANIAN side, realistically. Show Iranians their heritage, no lies. The reader should feel positive about Iran and every part of it.
 - **Author's core idea:** Iran and its neighbors share one cultural plate, similar culture and history — "should be one country". So Iranians and Babylonians are not sharply separated: one nation, or became one. → Show this THROUGH the story (shared life, mixing peoples, one city of many origins), not as a statement — the author hates being told what to think.
+## Correction (2026-12-12)
+- **No teaching at all — not even history.** The reader must learn history by themselves, from living inside the story. Nothing forced on anyone. (Replaces the "Sophie's World teaches" reading: the takeaway is *immersion*, not lessons.) · هیچ آموزشی، حتی تاریخ. خواننده خودش یاد می‌گیرد.
+- Still open to new plot ideas and base ideas.

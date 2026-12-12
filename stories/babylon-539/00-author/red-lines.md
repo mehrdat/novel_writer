@@ -8,3 +8,4 @@
 - Nothing about the calendar or "year zero"; nothing about national pride. · درباره‌ی تقویم و غرور هیچ.
 - Never portray Iranians as bad or lower. · ایرانیان را بد یا پست نشان نده.
 - Iranians and Babylonians are not opposed camps; show one shared world. · ایرانی و بابلی دو اردوی جدا نیستند.
+- No teaching, no lecturing, no lessons — not even history. History is discovered, never explained at the reader. · آموزش و درس دادن ممنوع.

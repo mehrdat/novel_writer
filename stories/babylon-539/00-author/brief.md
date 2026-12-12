@@ -2,7 +2,7 @@
 
 | | EN | FA |
 |---|---|---|
-| Model | Like Sophie's World: a story that TEACHES real history on every page | مثل «دنیای سوفی»: داستانی که تاریخ را آموزش می‌دهد |
+| Model | NO teaching, not even history. The reader discovers history by walking inside it; nothing is forced on anyone | هیچ آموزشی، حتی تاریخ. خواننده خودش تاریخ را کشف می‌کند؛ هیچ چیز تحمیل نمی‌شود |
 | Book | Historical novel, 250–300 pages (~70k words, ~25 chapters). Farsi first, then English edition | رمان تاریخی، ۲۵۰ تا ۳۰۰ صفحه. اول فارسی، بعد نسخه‌ی انگلیسی |
 | Time | ~2 weeks before to ~2 weeks after Cyrus takes Babylon (Oct 539 BCE) | دو هفته پیش تا دو هفته پس از ورود کوروش به بابل |
 | Places | Babylon + links to places in today's Iran (Susa, Hamadan, Zagros, Fars…) | بابل و پیوند با جاهایی در ایران امروز |

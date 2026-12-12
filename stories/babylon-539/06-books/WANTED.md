@@ -35,3 +35,12 @@ Drop files here (PDF or photos). Name: `Author - Title.pdf`.
 | ⚪ | Herodotus Book 1, Xenophon *Cyropaedia*, Bible (Isaiah 40–55, Daniel 5, Ezra 1) | Later legends: only "what people said" | fact-checker |
 
 Agents add more rows here when they need a book.
+
+## Added after Phase 1 research (2026-12-12)
+| P | Book | Why | Agent |
+|---|---|---|---|
+| 🔴 | George, *Babylonian Topographical Texts* (1992) | City streets, gates, quarters: missing from all our books | historian, culture |
+| 🔴 | Brosius, *Women in Ancient Persia 559–331 BC* (1996) | Women's lives, test the "Elamite women freer" idea | historian, culture |
+| 🟡 | Hinz, *The Lost World of Elam* · Farsi «دنیای گمشده‌ی ایلام» | Elam for ordinary readers | historian (Iran) |
+| 🟡 | Schaudig, *Die Inschriften Nabonids und Kyros'* (2001) | Verse Account + Cylinder text | historian, linguist |
+| ⚪ | Zawadzki (1988) on Ugbaru/Gubaru | Who Ugbaru was | historian |
