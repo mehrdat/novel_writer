@@ -44,7 +44,16 @@ How to read a printed page number from the text files (checked in the ch01 fact-
 - KR «کوروش رهایی‌بخش», PS «فضای ایرانی», MD «ایزدان ایرانی»: the number line is the page **header** (text after it = that page).
 - DD «داریوش دادگر»: the number line is the page **footer** (text before it = that page).
 - ZM «آسمان شبانه»: form-feed pages, PDF page = printed page.
-- Kuhrt 2007, Briant 2002: form-feed pages; printed number at page foot. Nabonidus Chronicle iii = Kuhrt **p.51** (not 50).
+- Kuhrt 2007: form-feed pages; printed number at page **foot**. Nabonidus Chronicle ii (550–547) = Kuhrt **p.50**; col. iii (539) = **p.51**; Verse Account col. v (Zeriya) = **p.78**, its notes **p.80**; Dynastic Prophecy = **p.80**.
+- Briant 2002: form-feed pages; printed number at page **top** (corrected in the ch02–06 fact-check; e.g. "41" opens the Opis/Sippar page, "342" opens the Ebabbar page).
 - Beaulieu 1989: `PDF page` marker covers two printed pages; use the running head ("86 The Reign…", "…87").
 - Hinz, Mirsaeedi, Chiera «الواح بابل», other OCR books: cite `PDF page N`.
 Known Vakili slips: PS p.22 dates the Sukkalmah period to the mid-3rd millennium (it is c.1850–1500 BCE, Mirsaeedi p.39); KR p.200 says chronicles call Cyrus "king of Elam" (the Chronicle does not; the Dynastic Prophecy does, Kuhrt p.80).
+More slips and cautions (ch02–06 fact-check, 2026-12-12):
+- **Sippar 14th, not 15th (confirmed).** KR p.272, p.273 and p.670 say Sippar fell on «روز پانزدهم» (15 Tashritu, «بیستم مهر»). The Chronicle has the **14th** (10 Oct 539): Kuhrt p.51, Briant p.41, Beaulieu p.230. Vakili contradicts himself on KR p.274 («تنها دو روز پیش از سقوط شهر بابل» = 14th). Use the 14th. (Facts map row "14/15 Tashritu" should read 14.)
+- **Dur-karašu.** KR p.276 says that, per the Dynastic Prophecy, Belshazzar went to the fortress Dur-karašu shortly after the Persian attack (539). The Dynastic Prophecy (Kuhrt p.80) names neither. Dur-karašu is in the Chronicle for **547**: the queen-mother died there and "the prince and his army" mourned (Kuhrt p.50; Briant p.34; Waters ch.4). For 539 = [استنباط] at most.
+- **Ugbaru "probably aged"** (KR p.263) rests on Xenophon's "old Assyrian general Gobryas" and Daniel's "62 years" (KR p.262). Red line: not evidence. His age = [خیال].
+- **"No one carried weapons in Esagila"** (KR p.276, p.670) is one translation of Chronicle iii 17; Kuhrt p.51 reads "interruption (of rites)… there was none"; Vakili himself, KR p.278: "Gutians with their weapons around the gates". Cite both.
+- **Zeriya the šatammu** (Verse Account, Kuhrt p.78; Vakili «زِنیا» KR p.682): the temple is not named; in the archives a Zēriya is *qīpu* of Esagil in Nabonidus yr 17, and the Verse Account may have the title wrong (Beaulieu p.216–217); another Zēriya was šatammu of Eanna (Uruk).
+- **namrum "pale"** for Gutian slaves (KR p.260): attested word; the "fair skin, blond hair" explanation is Vakili's (after Oppert 1877) = [استنباط].
+- **Eagle as Inšušinak's emblem** (KR p.520): asserted without source = [استنباط].
