@@ -29,3 +29,16 @@ Notes
 | ★★★ | Matt Waters, *King of the World: The Life of Cyrus the Great* (OUP 2022) | Kindle → text (`text/Waters-King-of-the-World-2022.txt`) | Main cross-check of Vakili on Cyrus, Opis, Babylon 539 | historian, fact-checker, plotter |
 | ★★ | نادر میرسعیدی، «تاریخ سیاسی ایلام باستان» (۱۳۷۵) | scanned PDF → OCR text (84 pp.) | Elamite political history, royal succession through sisters | historian (Iran) |
 | ★★ | گیلانی، اکبری، یاری، «بازتاب فرهنگ پیشرفتهٔ ایلام باستان در اندیشهٔ کوروش هخامنشی» (article, 14 pp.) | PDF | Elamite culture in Cyrus's thought, women's status | historian (Iran), culture |
+
+## Received 2026-12-12 from your Mac folder `Novel/`
+| ★ | Book | Format | Use | Agents |
+|---|---|---|---|---|
+| ★★★ | Kuhrt, *The Persian Empire: A Corpus of Sources* (2007) | text, full | ALL primary sources: Chronicle, Cylinder, Verse Account → main cross-check of Vakili | all, fact-checker |
+| ★★★ | Briant, *From Cyrus to Alexander* (2002) | text, full | Standard history of the empire | historian, fact-checker |
+| ★★★ | Beaulieu, *The Reign of Nabonidus* (1989) | scanned → OCR (eng, 142 pp.) | Nabonidus, Babylon's last years | historian (Babylon) |
+| ★★★ | هینتس، «دنیای گمشدهٔ ایلام» | scanned → OCR (216 pp.) | Elamite life, belief, women | historian (Iran), culture |
+| ★★ | ایرج افشار سیستانی، «ایلام و تمدن دیرینهٔ آن» | scanned → OCR (635 pp.) | Elam, long history (much on later Ilam province) | historian (Iran) |
+| ★★ | «تاریخ سرزمین ایلام از روزگار باستان تا انقراض حکومت والیان لرستان و ایلام» (author name unclear in OCR: «ناصر راد»?) | scanned → OCR (316 pp.) | Elam / Ilam region | historian (Iran) |
+| ★★ | لئونارد کینگ، «تاریخ بابل» (ترجمهٔ رقیه بهزادی) | scanned → OCR (427 pp.) | Babylon history (old, 1915; use with care) | historian (Babylon) |
+| ★ | ادوارد کی‌یرا، «الواح بابل» (*They Wrote on Clay*) | scanned → OCR (388 pp.) | Daily life from tablets, popular | culture |
+OCR note: scanned books are searchable but have OCR errors; quote from the PDF page (`=== PDF page N ===` markers).
