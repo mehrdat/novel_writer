@@ -46,3 +46,16 @@ Agents add more rows here when they need a book.
 | ⚪ | Zawadzki (1988) on Ugbaru/Gubaru | Who Ugbaru was | historian |
 | 🟡 | Kleber, *Tempel und Palast* (2008) | Crown vs Uruk's Eanna temple | historian |
 | 🟡 | Waerzeggers, *Marduk's Priests* (2010) | Who the Esagila priests were | historian |
+
+## Elam & Media (requested by author 2026-12-12)
+| P | Book | Why |
+|---|---|---|
+| 🔴 | مجیدزاده، «تاریخ و تمدن ایلام» | Iranian base source on Elam |
+| 🔴 | هینتس، «دنیای گمشدهٔ ایلام» (ترجمهٔ فیروزنیا) | Elamite life and belief |
+| 🔴 | Waters, *A Survey of Neo-Elamite History* (2000) | Exactly our period |
+| 🔴 | Álvarez-Mon, Basello, Wicks (eds.), *The Elamite World* (2018) | Society, women |
+| 🔴 | دیاکونوف، «تاریخ ماد» (ترجمهٔ کشاورز) | Media classic |
+| 🔴 | Lanfranchi, Roaf, Rollinger (eds.), *Continuity of Empire (?)* (2003) | Modern view of Media |
+| 🔴 | Encyclopaedia Iranica: "Media", "Elam" | Free, short |
+| 🟡 | Álvarez-Mon, *The Arjan Tomb* (2010) | 6th-c. Elamite objects near Behbahan |
+| 🟡 | آمیه، «تاریخ ایلام» (ترجمهٔ بیانی) | Short history |

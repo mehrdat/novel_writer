@@ -68,3 +68,8 @@ Write anything: ideas, scenes, sentences, feelings. · هر چیزی: ایده،
 - Wants more POLITICAL context for plots.
 - Needs a **hinge (لولا)**: one central thing to build the story on.
 - No evidence from Herodotus. Judeans background only (author's view: one group among many deportees).
+## 2026-12-12 (11:38) direction
+- Hinge accepted: «هفده روز بی‌شاه». Develop the story further.
+- Much more MEDIA and ELAM detail in the story. The Elamite woman is PROUD of her Elamite culture. Author's view: Elam was very advanced in women's rights → show it through concrete (attested) details.
+- Love story yes, but the story must show INTRIGUES and POLITICAL GAMES in detail — "one of the most attractive parts". Main historical actors must be inside these intrigues.
+- Cyrus appears ON SCREEN in some scenes, not always behind the picture.
