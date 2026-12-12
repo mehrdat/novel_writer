@@ -63,3 +63,8 @@ Write anything: ideas, scenes, sentences, feelings. · هر چیزی: ایده،
 ## Correction (2026-12-12)
 - **No teaching at all — not even history.** The reader must learn history by themselves, from living inside the story. Nothing forced on anyone. (Replaces the "Sophie's World teaches" reading: the takeaway is *immersion*, not lessons.) · هیچ آموزشی، حتی تاریخ. خواننده خودش یاد می‌گیرد.
 - Still open to new plot ideas and base ideas.
+## 2026-12-12 feedback on hooks
+- Likes the research. Most hooks will be used as SUBSTORIES.
+- Wants more POLITICAL context for plots.
+- Needs a **hinge (لولا)**: one central thing to build the story on.
+- No evidence from Herodotus. Judeans background only (author's view: one group among many deportees).

@@ -9,3 +9,5 @@
 - Never portray Iranians as bad or lower. · ایرانیان را بد یا پست نشان نده.
 - Iranians and Babylonians are not opposed camps; show one shared world. · ایرانی و بابلی دو اردوی جدا نیستند.
 - No teaching, no lecturing, no lessons — not even history. History is discovered, never explained at the reader. · آموزش و درس دادن ممنوع.
+- No evidence from Herodotus. Herodotus (and similar Greek tales) is never used as evidence for events. · هرودوت سند نیست.
+- Judeans: may appear in the background, never in the spotlight. · یهودیان فقط در پس‌زمینه، هرگز در مرکز.
