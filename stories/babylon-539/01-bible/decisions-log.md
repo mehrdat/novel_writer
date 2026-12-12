@@ -15,3 +15,11 @@ Each entry: Farsi + English summary · label [سند]/[استنباط]/[خیال
 | 2026-12-12 | Pair meets Cyrus; important fictional event touching reality | Author |
 | 2026-12-12 | Ugbaru's death: suspense, cause proposed later | Author |
 | 2026-12-12 | No Herodotus as evidence; Judeans background only | Author |
+
+## 2026-12-12 15:13 — author
+- Heroine name: **Uto / اوتو** (approved).
+- Mede hero renamed **Azarin / آذرین** (author is Mehrdad himself).
+- Ending destination: not Susa → Der → "territory of Gutium" (Cylinder l.31) = Zagros (Kermanshah/Ilam), ending at the foot of Bisotun on the Babylon–Ecbatana road. Susa stays in the petition.
+- Time span flexible; heroes may be several young people.
+- Style: Simin Daneshvar + Gholamhossein Saedi + a touch of Hedayat. Author will revisit style later.
+- GO: start writing + critiquing together.

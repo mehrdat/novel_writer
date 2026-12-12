@@ -38,3 +38,13 @@ Agents add more rows here when they need a book.
 
 ## Received
 See `06-books/BOOKS.md` — 10 Vakili books, lead: «کوروش رهایی‌بخش».
+
+## Page conventions in `06-books/text/` (fact-checker, 2026-12-12)
+How to read a printed page number from the text files (checked in the ch01 fact-check):
+- KR «کوروش رهایی‌بخش», PS «فضای ایرانی», MD «ایزدان ایرانی»: the number line is the page **header** (text after it = that page).
+- DD «داریوش دادگر»: the number line is the page **footer** (text before it = that page).
+- ZM «آسمان شبانه»: form-feed pages, PDF page = printed page.
+- Kuhrt 2007, Briant 2002: form-feed pages; printed number at page foot. Nabonidus Chronicle iii = Kuhrt **p.51** (not 50).
+- Beaulieu 1989: `PDF page` marker covers two printed pages; use the running head ("86 The Reign…", "…87").
+- Hinz, Mirsaeedi, Chiera «الواح بابل», other OCR books: cite `PDF page N`.
+Known Vakili slips: PS p.22 dates the Sukkalmah period to the mid-3rd millennium (it is c.1850–1500 BCE, Mirsaeedi p.39); KR p.200 says chronicles call Cyrus "king of Elam" (the Chronicle does not; the Dynastic Prophecy does, Kuhrt p.80).
