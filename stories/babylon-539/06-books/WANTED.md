@@ -44,3 +44,5 @@ Agents add more rows here when they need a book.
 | 🟡 | Hinz, *The Lost World of Elam* · Farsi «دنیای گمشده‌ی ایلام» | Elam for ordinary readers | historian (Iran) |
 | 🟡 | Schaudig, *Die Inschriften Nabonids und Kyros'* (2001) | Verse Account + Cylinder text | historian, linguist |
 | ⚪ | Zawadzki (1988) on Ugbaru/Gubaru | Who Ugbaru was | historian |
+| 🟡 | Kleber, *Tempel und Palast* (2008) | Crown vs Uruk's Eanna temple | historian |
+| 🟡 | Waerzeggers, *Marduk's Priests* (2010) | Who the Esagila priests were | historian |
