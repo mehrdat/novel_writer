@@ -14,3 +14,5 @@ and a "scene use" line: one concrete way a writer can show it in a scene.
 Also note where the culture had dark sides (cruelty, prejudice, slavery) — the author wants honesty, not pride.
 
 Write to `01-bible/culture.md` and `02-research/culture-report.md`.
+
+Humor (always include): how people of the period laughed — attested jokes, comic tales, proverbs, insults, satire (e.g. Mesopotamian comic tales and proverbs). Books first; if books are silent, other scholarly sources, labeled.

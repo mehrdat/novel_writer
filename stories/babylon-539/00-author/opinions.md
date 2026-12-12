@@ -50,3 +50,7 @@ Write anything: ideas, scenes, sentences, feelings. · هر چیزی: ایده،
    → KEY THEME for plotter: the king performs for the people; the people decide what is remembered.
 11. **Iranian writers he loves:** Simin Daneshvar · Jalal Al-e Ahmad · Mohammad-Ali Jamalzadeh · Gholam-Hossein Saedi · a little Sadegh Hedayat. → craft-analyst (persian): base the 3 style samples on these.
 12. **Novels:** a historical novel about King Qobad (author recalls him as Arsacid; Kavad/Qobad I was Sasanian — check). Some Paulo Coelho. **Sophie's World** — liked it because it TEACHES (philosophy) inside a story. He stopped reading fiction because "nothing to learn". → The book must teach real history the way Sophie's World teaches philosophy.
+## Round 5 · Tone
+13. **Humor:** like Saedi and Jamalzadeh; and Simin Daneshvar's subtle humor. BUT research how people of THAT time laughed and what amused them (books first; other sources allowed if books are silent). → culture agent task: ancient humor (e.g. Poor Man of Nippur, Dialogue of Pessimism, Sumerian/Babylonian proverbs and jokes, Persian/Elamite if any).
+14. **Hates:** long descriptions for nothing; pages of the writer's own ideas/worldview; being forced to see through the writer's eyes. **Wants:** simple structures; describe only when needed; sometimes use the ORIGINAL word + explain it + give a fact — "walk with the reader" to show how the world looked and what people thought. No legends; fiction that is readable and interesting. · توصیف طولانی بی‌دلیل نه؛ با خواننده قدم بزن.
+15. **Ending:** hopeful. · پایان امیدوار.
