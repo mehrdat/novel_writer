@@ -59,3 +59,5 @@ Agents add more rows here when they need a book.
 | 🔴 | Encyclopaedia Iranica: "Media", "Elam" | Free, short |
 | 🟡 | Álvarez-Mon, *The Arjan Tomb* (2010) | 6th-c. Elamite objects near Behbahan |
 | 🟡 | آمیه، «تاریخ ایلام» (ترجمهٔ بیانی) | Short history |
+| 🟡 | Koschaker (1935), Susa legal tablets | Elamite women's legal rights (Old Elamite) |
+| 🟡 | Henkelman, *The Other Gods Who Are* (2008) | Elamite religion in Persian times |
