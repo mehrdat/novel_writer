@@ -41,3 +41,7 @@ Write anything: ideas, scenes, sentences, feelings. · هر چیزی: ایده،
 4. **Babylonian priests who welcomed Cyrus:** smart, and also survivors. · زیرک بودند و بازمانده.
 5. **Dark side of Iranian culture:** author asked for help → options proposed in interview (pending choice).
 6. **Bright side:** Iranshahr — the shared cultural "plate" of Iran and all its neighbors; the connections between peoples; Iran as a cradle of civilization. · ایرانشهر: همه‌ی کشورهای همسایه در یک سفره‌ی فرهنگی؛ پیوندها؛ ایران گهواره‌ی تمدن.
+## Round 3 · The hero
+7. **Hero:** Iranian. Ideally a **Mede man** dealing with an **Elamite woman**, both connected to Babylon. The Elamite woman must DO something (author believes women had more freedom in Elam → fact-check). A youth group from each culture is tempting but too complicated. Researchers may propose something more interesting from history, linked to today's Iran. · قهرمان ایرانی؛ مردی مادی و زنی ایلامی در پیوند با بابل. زن ایلامی باید کاری بکند.
+8. **Their "big deed":** open. They are normal people who want freedom and a normal life; their biggest concern is **peace and wealth** — "the most important human need". Author may return with a better idea. · دغدغه‌ی اصلی: صلح و رفاه.
+9. **Love story:** yes, interesting — but only if historically possible (could ordinary people meet and fall in love?). → Answered: love possible, marriage = family contract (see research notes).
