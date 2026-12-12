@@ -9,3 +9,9 @@ Each entry: Farsi + English summary · label [سند]/[استنباط]/[خیال
 | 2026-12-11 | English edition added (translator-en + editor-en) | Author |
 | 2026-12-11 | Lead history source: Vakili «کوروش رهایی‌بخش», compared with others | Author |
 | 2026-12-11 | Data in any language; bible readable in Farsi + English | Author |
+| 2026-12-12 | Hinge: «هفده روز بی‌شاه» | Author |
+| 2026-12-12 | CORE THEME: Cyrus's world order (political/economic/social), its roots visible | Author |
+| 2026-12-12 | Loot plot ambiguous, hints at enemies of the new order | Author |
+| 2026-12-12 | Pair meets Cyrus; important fictional event touching reality | Author |
+| 2026-12-12 | Ugbaru's death: suspense, cause proposed later | Author |
+| 2026-12-12 | No Herodotus as evidence; Judeans background only | Author |

@@ -73,3 +73,8 @@ Write anything: ideas, scenes, sentences, feelings. · هر چیزی: ایده،
 - Much more MEDIA and ELAM detail in the story. The Elamite woman is PROUD of her Elamite culture. Author's view: Elam was very advanced in women's rights → show it through concrete (attested) details.
 - Love story yes, but the story must show INTRIGUES and POLITICAL GAMES in detail — "one of the most attractive parts". Main historical actors must be inside these intrigues.
 - Cyrus appears ON SCREEN in some scenes, not always behind the picture.
+## 2026-12-12 (14:56) — CORE DIRECTION (overrides earlier priorities if they conflict)
+- **The main political subject of the novel = the WORLD ORDER Cyrus has in his head**: a political, economic and social order. The reader must easily see its ROOTS being created in these weeks — the order later completed by Darius and other kings. The novel shows, as a story, how Cyrus's order is about to take over the whole world. · بحث اصلی سیاسی: نظم جهانی کوروش (سیاسی، اقتصادی، اجتماعی)؛ ریشه‌هایش را در داستان ببینیم؛ داریوش و دیگران کاملش کردند.
+- Decision 1 (looting plot): keep the cause AMBIGUOUS; hint (never state) at partisans of chaos / opponents of the new order. Use the ambiguity in the Iranians' favor. · مبهم؛ تلویحاً گردن طرفداران آشوب و مخالفان نظم جدید.
+- Decision 2 (meeting Cyrus): YES, the pair can see/meet Cyrus — behind it an important fictional story that brushes against reality; through this meeting Cyrus could have done something very important. · دیدار با کوروش، با داستانی خیالی و مهم که به واقعیت تنه می‌زند.
+- Decision 3 (Ugbaru's death): keep the SUSPENSE to make the story more gripping; a hypothetical cause can be proposed later. · تعلیق؛ بعداً دلیل فرضی.
