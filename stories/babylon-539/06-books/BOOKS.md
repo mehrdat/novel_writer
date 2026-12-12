@@ -22,3 +22,10 @@ Notes
 - Text extraction is readable but loses some half-spaces (e.g. «اسطورهشناسی»). Quote from the PDF, not the text file.
 - Vakili's free editions allow non-commercial use with citation. Books stay in the project folder; they are NOT pushed to GitHub.
 - Still wanted: the 🔴 books in `WANTED.md` (Kuhrt, Finkel, Beaulieu, Briant, Waters, Tavernier, Arfaee) to cross-check Vakili.
+
+## Received 2026-12-12 (non-Vakili, for cross-checking)
+| ★ | Book | Format | Use | Agents |
+|---|---|---|---|---|
+| ★★★ | Matt Waters, *King of the World: The Life of Cyrus the Great* (OUP 2022) | Kindle → text (`text/Waters-King-of-the-World-2022.txt`) | Main cross-check of Vakili on Cyrus, Opis, Babylon 539 | historian, fact-checker, plotter |
+| ★★ | نادر میرسعیدی، «تاریخ سیاسی ایلام باستان» (۱۳۷۵) | scanned PDF → OCR text (84 pp.) | Elamite political history, royal succession through sisters | historian (Iran) |
+| ★★ | گیلانی، اکبری، یاری، «بازتاب فرهنگ پیشرفتهٔ ایلام باستان در اندیشهٔ کوروش هخامنشی» (article, 14 pp.) | PDF | Elamite culture in Cyrus's thought, women's status | historian (Iran), culture |
