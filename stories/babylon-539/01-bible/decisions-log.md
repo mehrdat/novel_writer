@@ -23,3 +23,10 @@ Each entry: Farsi + English summary · label [سند]/[استنباط]/[خیال
 - Time span flexible; heroes may be several young people.
 - Style: Simin Daneshvar + Gholamhossein Saedi + a touch of Hedayat. Author will revisit style later.
 - GO: start writing + critiquing together.
+
+## 2026-12-13 01:33 — author
+- آذرداد keeps his name for now.
+- Namru's real name stays hidden for the whole book.
+- Small Iranian-side characters MAY do minor wrongs (realism) — red line still: Iranians never shown as bad/lower overall.
+- Ch.5 two POVs: left to showrunner → kept.
+- GO: write through chapter 12.

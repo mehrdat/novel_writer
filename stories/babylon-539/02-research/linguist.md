@@ -126,10 +126,11 @@ Key days. The Babylonian day starts at sunset.
 |---|---|---|---|
 | 3 Tašrītu | 29 Sep | Bel's festival in Tashritu (Bel is dressed) | KR p.322 (ABL 956; Assyrian-period letter) [سند] |
 | ? Tašrītu | early Oct | Battle at Opis | KR p.669–670 [سند] |
-| 14 Tašrītu | 10 Oct | Sippar taken without battle; Nabonidus flees | ABC 7 iii 14 [استنباط]. **KR p.670 says the 15th**: flag for fact-checker |
+| 14 Tašrītu | 10 Oct | Sippar taken without battle; Nabonidus flees | Kuhrt p.51; Bea p.230 [سند]. KR p.670 "15th" = Vakili slip (fact-check 2026-12-12) |
 | 16 Tašrītu | 12 Oct | Ugbaru and the army enter Babylon | KR p.331, p.670 [سند] |
-| 16 Tašrītu | 12 Oct | Babylon tablet already names Cyrus "king of Babylon and the lands" | KR p.332 [سند] |
-| 19 Tašrītu | 15 Oct | Sippar tablet dated to Cyrus | KR p.332 [سند] |
+| ~~16 Tašrītu~~ | ~~12 Oct~~ | ~~Babylon tablet already names Cyrus "king of Babylon and the lands"~~ | KR p.332 = **Vakili slip, do not use** (fact-check 2026-12-13): contradicts Bea p.230–231 (Uruk Nabonidus on 17th; first Cyrus date 19th) and KR p.332 itself. See 01-bible/sources.md |
+| 17 Tašrītu | 13 Oct | Uruk tablet (GCCI I 390) still dated by Nabonidus | Bea p.230; KR p.332 n.478 [سند] |
+| 19 Tašrītu | 15 Oct | Sippar tablet (CT 57:717) dated to Cyrus's accession year: first Cyrus date | Bea p.230–231; KR p.332 [سند] |
 | 3 Araḫsamnu | 29 Oct | Cyrus enters; green twigs; "peace" | KR p.670 [سند] |
 | night of 11 Araḫsamnu | 6 Nov | Ugbaru dies | KR p.670 [سند] |
 

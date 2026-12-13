@@ -48,6 +48,7 @@ EN: KR p.211: the Medes held "ancient Gutium, which had long been under the infl
 EN: KR p.260: Oppert (1877) published Akkadian texts where Gutian slaves are described as *namrum / namrūtum*, "pale and white" (Vakili, citing Gelb 1944: 43); Vakili links this to light skin and fair hair. Babylonian children shouting it at the shield-bearers [خیال]. Namru's real name is never given (intentional: "a young person whose name history forgot").
 
 **14. بل · Bēl; the god's leftovers** — [سند]
+**rev (2026-12-13, harmonised with ch12 fn4):** KR **p.391** says the leftovers came from Marduk's temple; KR **p.392** says in the same Sargon report they came from second-rank gods (Nabu, Tashmetum, a third) of other cities, "not Marduk's", and that the Cylinder has no such rite. Footnote now says "a report", "leftovers of the gods", and that Vakili gives it both ways (pointer to ch.12).
 **Draft 2 (2026-12-12):** footnote narrowed: leftovers sent **once**, to Sargon II of Assyria (KR **p.391**, Fuchs 1994: 332), not as a general custom; the tray to the guards [خیال].
 EN: Bēl "lord" = Marduk (standard; KR p.668 "خدای بل (مردوک)"). Leftovers of the god's meal sent from Marduk's temple to Sargon II as the sign of his recognition (KR p.391, citing Fuchs 1994: 332). In our scene the šatammu sends a tray to the **guards**, and the chief refuses it: a first, quiet test of the new masters (start of intrigue 3) [خیال]. The real "Marduk's-table" scene with Cyrus is ch.12.
 

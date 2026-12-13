@@ -57,3 +57,18 @@ More slips and cautions (ch02–06 fact-check, 2026-12-12):
 - **Zeriya the šatammu** (Verse Account, Kuhrt p.78; Vakili «زِنیا» KR p.682): the temple is not named; in the archives a Zēriya is *qīpu* of Esagil in Nabonidus yr 17, and the Verse Account may have the title wrong (Beaulieu p.216–217); another Zēriya was šatammu of Eanna (Uruk).
 - **namrum "pale"** for Gutian slaves (KR p.260): attested word; the "fair skin, blond hair" explanation is Vakili's (after Oppert 1877) = [استنباط].
 - **Eagle as Inšušinak's emblem** (KR p.520): asserted without source = [استنباط].
+
+More slips, cautions and page finds (ch07–10 fact-check, 2026-12-13):
+- **KR p.332 "16 Tashritu Babylon tablet naming Cyrus 'king of Babylon and the lands'" = slip (confirmed).** It contradicts Beaulieu p.230 (Uruk still dates by Nabonidus on the 17th; first Cyrus-dated tablet = Sippar, 19 Tashritu, CT 57:717, Bea p.230–231) and Vakili's own sentence on the same page (first document of the transfer = Sippar, 19th). It is also internally impossible («شانزدهم تشریتو… تنها پانزده روز بعد از ورود»: the 16th is the entry day). Do not use. The "commercial contract" on KR p.333 belongs to this doubtful tablet, not to the 20 Tashritu tablet. Uruk tablet = GCCI **I** 390 (KR p.332 n.478).
+- **Horseshoes: none in 539.** DD p.418: metal horseshoe not yet invented, saddle and stirrup not common; first shoe (felt + copper nails) early 4th c. BCE. (ch02 «نعل کرد» must go.)
+- **Coins.** Briant p.70: Lydian "croesids" struck and used at Sardis under Cyrus; no Persian coinage before Darius; Babylonia weighed silver. Never write "no coins existed in 539".
+- **Nabû-ahhē-bulliṭ.** Briant p.71: *šakin ṭēmi* under Nabonidus = the post **after** the *šakin māti*; highest administrator only in the first three Persian years.
+- **God's leftovers** (KR p.391): attested once, for Sargon II; KR p.392: from lesser gods, and absent from the Cylinder. Cyrus receiving Bel's table = [خیال].
+- **Cylinder l.24, Vakili's wording** (KR p.675): «سربازان فراوانم صلح‌جویانه به بابل در آمدند».
+- **Cyrus's whereabouts 12–29 Oct 539**: in no book (Kuhrt, Briant, Waters, KR p.331–337). Always [خیال].
+- **Nahhunte-utu** is in Hinz «دنیای گمشدهٔ ایلام» PDF p.160 (queen of Šilhak-Inšušinak; name "perhaps 'sun womb'").
+- **Untaš-Napiriša** = 1275–1240 BCE in Mirsaeedi PDF p.54 (other chronologies c.1340–1300): write "13th century BCE".
+- **Elamite chancery** = KR p.90–91. Seal PFS 93* (KR p.148) = Cyrus **I**.
+- **Gentilic "the Mede"** in a Babylonian document: Kuhrt p.717 ("Pattemidu, the Mede", Darius yr 20).
+- Page corrections: Āçina = DD **p.296** (not 295); Atta-hamiti-Inšušinak = KR **p.100** (not 101); «ماران و موران» = KR **p.194**; Drvāspā = MD p.203–204 (chapter-opening page, no header); Medes horse-breeders = KR **p.199** (elam-media.md's p.200 is wrong); *ganzabara* = Kuhrt p.719 n.4, p.806 n.2.
+- **MD** «ایزدان ایرانی»: page header lines read "NNN بخش …" (number + part title); chapter-opening pages have no header.
