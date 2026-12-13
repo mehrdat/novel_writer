@@ -30,3 +30,6 @@ Each entry: Farsi + English summary · label [سند]/[استنباط]/[خیال
 - Small Iranian-side characters MAY do minor wrongs (realism) — red line still: Iranians never shown as bad/lower overall.
 - Ch.5 two POVs: left to showrunner → kept.
 - GO: write through chapter 12.
+
+## 2026-12-13 22:35 — author
+- Book title: **هفده روز** (Hefdah Rooz / Seventeen Days).
