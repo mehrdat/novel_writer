@@ -22,3 +22,7 @@ Two moved men; "keep it" meaning; camp credit at Egibi; Azarin's return; asû; A
 - Ugbaru: one frailty sign kept (full weight on the seal); cut hovering groom and blue veins.
 - fn11 drops NC l.22 (death line); fn14 → [خیال] only; fn16 dated 535–534. Barik-il writing the list kept.
 - Draft kept as ch17-draft1.md.
+
+## پرداختِ نهایی (۱۹ دسامبر)
+- نثر: جمله‌های نیمه‌کاره/گنگ/ترجمه‌وار بازنویسی شد (فاعلِ مبهم، فعلِ افتاده، «جمله ماند»ها، قیمت‌گفتن‌ها)؛ پیرنگ و طنز دست‌نخورده.
+- پانویس‌ها به شیوهٔ ارجاعِ نو: نام کامل، *عنوان*، ص؛ اختلاف‌ها در یک جمله؛ بی‌منبع‌ها «منبعی نیافتیم؛ برداشت نویسنده است». شماره‌ها حفظ و جفت‌شدنِ [^n] بررسی شد.

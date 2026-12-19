@@ -69,3 +69,7 @@ Old draft kept as `ch01-draft1.md`. Research detail moved to `ch01-sources.md` (
 9. **Ending** cut to «دیگر نشمرد. آیینه را محکم‌تر گرفت و گوش داد.» Unlit boats kept (future loot clue, showrunner).
 10. **Fact-check must-fixes 1–12 applied** (nāmaru; «نیم پیمانه»; coins in Lydia not Babylon, daric c.515, DD p.389–392; Sukkalmah 1850–1500 via Mirsaeedi p.39, PS p.22 only; base-10/60 nuance via Chiera; Kuhrt p.49/51; Opis date disagreement Briant p.41 vs Waters/KR p.273 named in fn3; DD p.163 + Elamite month spelling; KR p.194–195 without "I"; DD p.408) plus label changes (Nahhunte via Hinz; price stela via Röllig, goods [استنباط]; Egibi head [استنباط] via Bea p.92; hatena use in 539 [استنباط]; grave custom strengthened PS p.25). Footnotes renumbered by order of appearance (Egibi now fn2; old fn8–19 shift).
 11. **Showrunner decisions honoured:** Opis fully ambiguous (no tilt); pistachio tale only as Zabdiya's caravan joke, no Greek author named in the reader footnote.
+
+## Final polish (editor, 19 Dec)
+- Prose: 10 sentences smoothed (e.g. «روی گرو می‌آمد» → «به گرو اضافه می‌شد»; «لبخندش به اوتو نمی‌رسید» → «از لب‌هایش آن‌طرف‌تر نرفت»).
+- Footnotes 1–19 rewritten to the new citation rule (author, *title*, page; Kuhrt vs Vakili on Opis named in one sentence).

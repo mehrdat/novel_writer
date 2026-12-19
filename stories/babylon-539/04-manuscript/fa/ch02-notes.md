@@ -52,3 +52,7 @@ Backup of rev.1: `ch02-draft1.md`. Body 2,570 → 2,690 words; footnotes 19 → 
 - **Style/ending:** a few softer, longer domestic sentences (butter, uncle's bread on the stone); «تهمسپاده» only in fn; tic "looked at X, then Y, then X" cut once. Ending no longer "alone at night with the object": it ends in dialogue with Tahm at the horses about the unknown visitor («ولی باریک‌ایل هر چه ببیند، می‌نویسد.»).
 - Kept: «پیرها بیدار نمی‌شوند…», «پیمانهٔ درست به لشکرِ دیگر», the ear going red, «پس اسب را هم بنویس», the mare eating, the blank stick («شمردن که گناه نیست»), Der price.
 - ✋ For plotter/showrunner: the night visitor is a new open thread (unpaid). Azardad name unchanged (rename pending author).
+
+## Final polish (editor, 19 Dec)
+- Prose: 10 sentences fixed (unclear subjects, «به آرامی» Aramaic/softly ambiguity, «ترجمه نکرده خندید» → «پیش از ترجمه خندید»).
+- Footnotes 1–17 rewritten to the new citation rule (author, *title*, page; Vakili vs Beaulieu on Ugbaru).

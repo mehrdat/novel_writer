@@ -59,3 +59,6 @@ Draft 1 saved as `ch11-draft1.md`. Body ≈2,980 words (whitespace count), 15 fo
 - **Ugbaru grey (arc critic 4.4 / review table):** Azarin, unwilling: Ugbaru halved the bread of the shield-bearers at Esagila yesterday, no reason given. Uto thinks of the pale boy. (✋ new small fact; ch12 does not contradict it — Namru's nose is now red, no hunger shown. Plotter: pay off or explain in ch13–14.)
 - «مثلِ کسی که» 2 → 1. Footnotes: repeats of earlier chapters removed (Tayma, *dišpu*, Esagila, šatammu); new: scribal practice, mixed names, steward, stamp seal.
 - Not done (left on purpose): the Der woman's line is paid in ch12 (Barik-il); "why they left Susa" stays open for the plotter (ch22?); boats/carts image (arc critic) not added.
+
+## Final polish (2026-12-19)
+- Prose: unclear/unfinished sentences rewritten (subjects, missing objects, calques); footnotes re-cited per style-guide «شیوهٔ ارجاع» (author, *title*, page; disagreements named). Palace steward unified to «پیشکار» (as ch13–17).

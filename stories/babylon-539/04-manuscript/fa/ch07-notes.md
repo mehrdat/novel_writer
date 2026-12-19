@@ -50,3 +50,8 @@ Length: ~2,540 words body (whitespace count, same method as ch01–06) + 19 read
 - **Relay** trimmed (two «باریک‌ایل برگرداند» / «از کلبایا پرسید» cut; the comic «این یکی را زود برگرداند» kept).
 - **Labels instead of «پیرمرد»:** «اجاره‌دارِ نخل‌های خسته», «مردِ کیسه‌به‌دست», «استادِ کلبایا / استاد». «پیرمرد» now only for the reed-weaver. Third «کیسه‌به‌دست» beat cut. Kalbaya's tongue-tic kept once; one «سرخ شد» cut; «جدی سر تکان داد».
 - Ending unchanged (critic: do not touch).
+
+
+## Final polish (2026-12-19, editor)
+- Prose: 14 unfinished/odd/calqued sentences rewritten (missing verbs, unclear subjects, ambiguous «آرامی», نیم‌فاصله); voice, humor and plot unchanged.
+- Footnotes 1–19 rewritten per style-guide citation rule (author, *book*, page; disagreements named; unsourced = «منبعی… نیافتیم؛ برداشت نویسنده است»); labels kept.

@@ -50,3 +50,7 @@ Inputs: no ch05 review exists; applied ch01-06-arc-critic.md (§2.1, §2.2, §2.
 4. **Continuity:** Tahm now empties **two** baskets (Uto keeps a third for the tithe handful and for Azarin's return). Kalbaya: the master sends the **Egibi house's** date tithe to Esagila by Uto the day after tomorrow; she adds ten-by-ten a handful of her own → matches ch06 (clay tag on the basket). Kalbaya's "Here too?" / "No, I said maybe" keeps rumour without inventing other incidents. "Like water sinking into earth" (verbatim ch01) replaced.
 5. **Footnotes:** fn3 corrected (Bea p.228: the inscription calls Gutians destroyers; "archetypal barbarians" is Beaulieu's reading); new fn15; old 15–18 renumbered 16–19 (drums now via Kalbaya, tagged "Kuhrt's translation"); fn19 notes the Egibi tithe [خیال]. Weighing scene kept (it is the arc critic's own "twist" scene, a payoff of ch.1).
 Open: chapter still switches POV once (Azarin → Uto) as in draft 1; style-guide rule 5 says one POV per chapter. Flag for showrunner/author; not changed here.
+
+## Final polish (editor, 19 Dec)
+- Prose: 10 sentences fixed (e.g. «آذرین کوتاه آمد. سرِ نرخ.» → «آذرین سرِ نرخ کوتاه آمد.»; «دستش را کمی بالا برد. لازم نیست.» → «…، یعنی لازم نیست.»; Aramaic/softly ambiguity of «به آرامی» removed).
+- Footnotes 1–19 rewritten to the new citation rule (Kuhrt vs Vakili on the Esagila line; Cylinder lines cited). fn4 age label → [خیال] to match ch02.

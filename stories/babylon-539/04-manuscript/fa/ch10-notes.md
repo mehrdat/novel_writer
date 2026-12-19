@@ -63,3 +63,8 @@ Length: ~2,650 words body (whitespace count) + 18 reader footnotes. Style: Azari
 - Azardad stood at the gate until about noon on 25 Tashritu, then left; nobody says where. ch.12 has him at the corner of the palace lane: compatible.
 - A camp rumour: "the king comes in eight more days, maybe" (true date 3 Arahsamnu = 29 Oct).
 - Barik-il has noticed Azardad's absence (he asked the guard).
+
+
+## Final polish (2026-12-19, editor)
+- Prose: 8 unfinished/odd/calqued sentences rewritten (missing verbs, unclear subjects, ambiguous «آرامی», نیم‌فاصله); voice, humor and plot unchanged.
+- Footnotes 1–18 rewritten per style-guide citation rule (author, *book*, page; disagreements named; unsourced = «منبعی… نیافتیم؛ برداشت نویسنده است»); labels kept.

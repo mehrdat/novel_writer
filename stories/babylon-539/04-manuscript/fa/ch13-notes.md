@@ -21,3 +21,6 @@ Who started the fire; was the shortage real; steward's new seal; Ugbaru's kept m
 - Footnotes: fn14 page → Kuhrt p.53 n.8; fn13 marker moved to the accession-year phrase; fn7 wording.
 - Prose: «تو سینه» / «تو زمستان» (ambiguous تو) fixed; cut narrator aside «ولی چه کسی فرقش را می‌دانست؟».
 - Draft kept as ch13-draft1.md.
+
+## Final polish (2026-12-19)
+- Prose: unclear/unfinished sentences rewritten (subjects, missing objects, calques); footnotes re-cited per style-guide «شیوهٔ ارجاع» (author, *title*, page; disagreements named).

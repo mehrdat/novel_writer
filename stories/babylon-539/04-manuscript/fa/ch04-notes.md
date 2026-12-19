@@ -59,3 +59,7 @@ Inputs: ch04-factcheck.md, ch04-critic.md, ch01-06-arc-critic.md. Draft 1 saved 
 5. **Narrator explanations cut:** "the joke from below the stairs became an order"; "later she understood it wasn't [stinginess]… a mirror passed hand to hand…"; "her tablet would start when the king started" (now: Kalbaya draws the wet cloth over it). Master's "17 years ago" made less lecture-like and tied to the attested adjoining estate (Bea p.92). Crooked basket set up earlier (Uto's hand brushes it in the courtyard).
 6. **Footnotes:** fn12 Dur-karašu corrected (547, Kuhrt p.50; 539 = [استنباط]); fn14 eagle → [استنباط]; fn7 adds adjoining Egibi land; fn17 adds "which gate stayed open is not in the texts". Sources file updated.
 Not done (nice-to-have, left for editor): Damqaya-takes-over-the-stall line (would clash with ch05, where Uto is at her stall on the 16th because Egibi is locked).
+
+## Final polish (editor, 19 Dec)
+- Prose: 6 sentences fixed (e.g. «ایستاد به خمره نگاه کرد» → «ایستاد و به خمره نگاه کرد»; «می‌گفت اوتو ده خرما را در تاریکی بچشد» → «می‌گفت اگر اوتو در تاریکی ده خرما بچشد»).
+- Footnotes 1–17 rewritten to the new citation rule (Beaulieu pages; Vakili’s Dur-karašu reading named as his).

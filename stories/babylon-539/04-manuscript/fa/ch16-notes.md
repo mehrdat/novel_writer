@@ -20,3 +20,7 @@ Ecbatana business (later, 537 only in fn); Tahm's pigeon; loan/seal/asû/garriso
 - Ugbaru: one frailty sign kept (broth); «سرور خواب است» ×2 and «کسی را نمی‌بیند» replaced (Tahm's pigeon line now a smile).
 - Cut Itti-Marduk aphorism; one longer Dowlatabadi sentence (boats at the bird market); fn11/fn16 labels split.
 - Draft kept as ch16-draft1.md.
+
+## پرداختِ نهایی (۱۹ دسامبر)
+- نثر: جمله‌های نیمه‌کاره/گنگ/ترجمه‌وار بازنویسی شد (فاعلِ مبهم، فعلِ افتاده، «جمله ماند»ها، قیمت‌گفتن‌ها)؛ پیرنگ و طنز دست‌نخورده.
+- پانویس‌ها به شیوهٔ ارجاعِ نو: نام کامل، *عنوان*، ص؛ اختلاف‌ها در یک جمله؛ بی‌منبع‌ها «منبعی نیافتیم؛ برداشت نویسنده است». شماره‌ها حفظ و جفت‌شدنِ [^n] بررسی شد.

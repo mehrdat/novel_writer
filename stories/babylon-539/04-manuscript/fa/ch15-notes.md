@@ -26,3 +26,6 @@ Petition to Ugbaru (ch17); the loan tablet/seal; asû; garrison; Azarin's return
 - Petition: «چهار خانهٔ دِری… خانهٔ شوشیِ دیگر» + «هفت خانه بود و هشت ناخن» (makes 8 marks / 7 households clear).
 - fn2 now [سند] via Hinz PDF p.67, 135; cut Damqaya explanation sentence; «یک جوری» → «شاید حق با او بود».
 - Draft kept as ch15-draft1.md.
+
+## Final polish (2026-12-19)
+- Prose: unclear/unfinished sentences rewritten (subjects, missing objects, calques); footnotes re-cited per style-guide «شیوهٔ ارجاع» (author, *title*, page; disagreements named).

@@ -64,3 +64,6 @@ Draft 1 saved as `ch12-draft1.md`. Body ≈2,640 words, 16 footnotes.
 - **Tics:** relay 12 → 5; «مثلِ کسی که» 8 → 3 (stone, bead, bow); «آهسته» 12 → 4; «به آرامی» 0.
 - **Footnotes:** fn1 (date + 13 days), fn3 trimmed, fn4 (Sargon) "second-rank gods… not Marduk", fn6 Zeriya / Rimut the *zazakku* (Kuhrt p.80 n.23), fn7 "not common", fn8 *šar Bābili u mātāti* (KR p.332 n.474), fn9 + KR p.157, fn12 "far more than Ahuramazda", fn13 one line, fn15 new (KR p.196). Old fn2 (repeat) removed.
 - **Cross-fixes:** ch06 fn14 harmonised (leftovers "of the gods", Vakili gives it both ways, KR p.391 vs 392); ch09 fn16 one line. ⚠ `book-ch01-06.md` still carries the old ch06 fn14 — recompile.
+
+## Final polish (2026-12-19)
+- Prose: unclear/unfinished sentences rewritten (subjects, missing objects, calques); footnotes re-cited per style-guide «شیوهٔ ارجاع» (author, *title*, page; disagreements named).

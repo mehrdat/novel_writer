@@ -57,3 +57,8 @@ Inputs: ch06-factcheck.md, ch06-critic.md, ch01-06-arc-critic.md. Draft 1 saved 
 4. **Curtain cough removed** → «صدای جامی آمد که کسی آن را آهسته روی سینی گذاشت. بعد دو صدا، آهسته…». No cough for Ugbaru in ch.6; cup = poison seed, two voices = political seed (outline §5ب).
 5. **Callback to ch.2:** when the Medes mention «آذرین ما», Namru asks; "our purchaser, the one who paid for the four-square Gutian's bread at the canal village" — half of that bread went into Namru's mouth. Also: Uto's basket has a clay tag (Egibi tithe); "like a dog hearing a familiar voice" → "like a goat hearing the herdsman"; officer "had forgotten Namru" (makes the overheard letter plausible).
 Fact-check: fn7 Zēriya rewritten (Verse Account title, archival *qīpu* of Esagil, Bea p.216–217); fn10 "for the years whose text survives"; letter «که در سال‌های تیما…» (New Year festival was held Nisan 539); fn13 relabelled (word [سند], reason [استنباط], 539 use [خیال]); fn14 Sargon II once. ⚠ ch02 is being revised in parallel: if the canal-village bread scene changes, re-check the callback.
+
+
+## Final polish (2026-12-19, editor)
+- Prose: 13 unfinished/odd/calqued sentences rewritten (missing verbs, unclear subjects, ambiguous «آرامی», نیم‌فاصله); voice, humor and plot unchanged.
+- Footnotes 1–17 rewritten per style-guide citation rule (author, *book*, page; disagreements named; unsourced = «منبعی… نیافتیم؛ برداشت نویسنده است»); labels kept.

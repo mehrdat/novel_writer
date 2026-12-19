@@ -51,3 +51,7 @@ Backup of rev.1: `ch03-draft1.md`. Body 2,508 → 2,624 words; footnotes 17 → 
 - **Realism / cost / fear:** wife grabs the girl's collar when strangers come; in Sippar a man snatches his child and slams the door, a Gutian's hand goes to his shield; Gutians paid triple "from tomorrow's ration" («تو؟ یا اوگبارو؟») and Azarin marks a line that is not barley. Narrator's glosses cut (the shepherd's gesture, "the double look at the scale", "children are always ahead", "the only smell like home"). Shepherd mostly «چوپان».
 - **Ending varied:** returned silver now happens at the fire with Tahm and the magus; best line kept («برای نقره‌ای که پس می‌آمد، روی هیچ‌کدام جایی نبود»), then Babylon order, and the chapter ends on dialogue: «بابل هم در را باز می‌کند؟» / «بابل دروازه زیاد دارد.»
 - Kept untouched: «اوپیس؟ / در. فقط در.», the street rumours and old woman's sieve, the baker, «آتشِ جشن با آتشِ شهرِ سوخته فرقی ندارد», «برای اینکه امشب کسی درِ خانه‌شان را نمی‌زند», «چوبِ یدکی زود پر می‌شود… نگاه کن کدام», mother's empty bowl.
+
+## Final polish (editor, 19 Dec)
+- Prose: 11 sentences fixed (e.g. «سنگ‌های زن، که سنگ نبودند، دو تکه آجر بودند» → «وزنه‌های زن: دو تکه آجرِ صاف، نه سنگ»; «فرقِ لنگی» → «بهای لنگی»).
+- Footnotes 1–16 rewritten to the new citation rule (Kuhrt vs Vakili on 14th/15th and on Esagila named).

@@ -50,3 +50,8 @@ Length: ~2,530 words body (whitespace count) + 17 reader footnotes. Style: balan
 - **Relay:** «کلبایا برگرداند» / «از کلبایا پرسید» cut from 11 to 1 (+ two places where Kalbaya volunteers). Azarin adds the second date before Kalbaya opens his mouth. «تهم!» named once so the reader knows the youth.
 - «به آرامیِ بازاری‌اش» → «با همان چند کلمه آرامیِ بازار». Kalbaya's tongue-tic cut. "Nail under an account" image → «مثلِ مشتری‌ای که حسابی را قبول ندارد ولی پایش مُهر می‌زند».
 - Ending kept (critic: do not touch); the new garrison beat sits before it so the dusk line now lands on a threat.
+
+
+## Final polish (2026-12-19, editor)
+- Prose: 12 unfinished/odd/calqued sentences rewritten (missing verbs, unclear subjects, ambiguous «آرامی», نیم‌فاصله); voice, humor and plot unchanged.
+- Footnotes 1–17 rewritten per style-guide citation rule (author, *book*, page; disagreements named; unsourced = «منبعی… نیافتیم؛ برداشت نویسنده است»); labels kept.

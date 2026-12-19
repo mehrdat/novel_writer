@@ -23,3 +23,6 @@ Loan's man; seal's buyer; asû turned away (illness/poison/scapegoat all open); 
 - Ugbaru: frailty limited to the asû thread (cut «برای راست ماندن زحمت می‌کشد»).
 - fn14/15 renumbered; Hamadan «دو سال بعد، در ۵۳۷»; «و تو نرفت» / «سبد را تو آورد» fixed; Kalbaya's «چرا را دیگران…» aphorism cut (third «چرا» line).
 - Draft kept as ch14-draft1.md.
+
+## Final polish (2026-12-19)
+- Prose: unclear/unfinished sentences rewritten (subjects, missing objects, calques); footnotes re-cited per style-guide «شیوهٔ ارجاع» (author, *title*, page; disagreements named).

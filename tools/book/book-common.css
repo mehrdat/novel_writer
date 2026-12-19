@@ -1,0 +1,21 @@
+p { margin: 0; text-indent: 1.4em; text-align: justify; hyphens: auto; }
+h1 + p, h2 + p, hr + p, p:first-child, blockquote p, li p, td p, .footnotes p { text-indent: 0; }
+h1 { font-size: 1.6em; text-align: center; margin: 3em 0 0.4em; font-weight: 700; }
+h1 .ch-title { display: block; font-size: 0.75em; font-weight: 400; color: #555; margin-top: 0.5em; }
+h2 { font-size: 1.15em; margin: 1.6em 0 0.6em; }
+hr { border: 0; text-align: center; margin: 1.2em 0; height: 1em; }
+hr::after { content: "❋"; color: #888; }
+table { border-collapse: collapse; width: 100%; font-size: 0.85em; margin: 1em 0; }
+th, td { border-bottom: 1px solid #ccc; padding: 0.3em 0.4em; vertical-align: top; }
+code { font-family: inherit; font-size: 0.78em; color: #8a6d3b; background: none; }
+.footnotes { font-size: 0.8em; line-height: 1.55; margin-top: 2em; border-top: 1px solid #bbb; padding-top: 0.6em; }
+.footnotes hr { display: none; }
+.footnotes ol { padding-inline-start: 1.6em; }
+.footnotes li { margin-bottom: 0.35em; }
+a.footnote-ref { text-decoration: none; }
+a.footnote-ref sup { font-size: 0.7em; }
+a.footnote-back { text-decoration: none; font-size: 0.8em; }
+nav#TOC ul, nav#toc ol { list-style: none; padding: 0; }
+
+h1 .sep { display: none; }
+nav .sep, nav#toc .sep { display: inline; }

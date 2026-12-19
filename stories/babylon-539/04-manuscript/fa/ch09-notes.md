@@ -57,3 +57,8 @@ Length: ~2,900 words body (whitespace count, same method as ch05/ch06) + 18 read
 - **Ugbaru frailty:** only the blue veins remain; rising with a hand on Azarin's shoulder is now a held gesture of trust, not support.
 - **Clock:** Zababa's servant: «هفت روز است میزبان معلوم نیست کیست.»
 - Petitioners merged into one sentence; one recycled simile cut.
+
+
+## Final polish (2026-12-19, editor)
+- Prose: 15 unfinished/odd/calqued sentences rewritten (missing verbs, unclear subjects, ambiguous «آرامی», نیم‌فاصله); voice, humor and plot unchanged.
+- Footnotes 1–17 rewritten per style-guide citation rule (author, *book*, page; disagreements named; unsourced = «منبعی… نیافتیم؛ برداشت نویسنده است»); labels kept.
