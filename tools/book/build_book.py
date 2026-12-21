@@ -15,6 +15,8 @@ ROOT = Path(__file__).resolve().parents[2]          # Studio/
 TOOLS = Path(__file__).resolve().parent
 STORY = ROOT / "stories" / "babylon-539" / "04-manuscript"
 OUT = STORY / "book"
+AUTHOR = STORY.parent / "00-author"
+COVERS = {"fa": "Farsi_cover.jpg", "en": "English_Cover.jpg"}   # put them in 00-author/
 
 META = {
     "fa": dict(title="هفده روز", subtitle="رمان", author="مهرداد",
@@ -101,6 +103,21 @@ def fonts(lang):
     return sorted(d.glob("Vazirmatn-*.ttf")) if lang == "fa" else sorted(d.glob("eb-garamond-*.woff"))
 
 
+def cover_path(lang: str):
+    p = AUTHOR / COVERS[lang]
+    return p if p.exists() else None
+
+
+def cover_html(lang: str, tmp: Path):
+    """Full-bleed cover page for the PDF (the cover art already carries the title)."""
+    c = cover_path(lang)
+    if not c:
+        return []
+    h = tmp / "cover.html"
+    h.write_text(f'<div class="cover-page"><img src="{c.as_uri()}" alt=""></div>\n')
+    return ["--include-before-body", str(h)]
+
+
 def build(lang: str, do_epub=True, do_pdf=True):
     OUT.mkdir(parents=True, exist_ok=True)
     name = "hefdah-rooz" if lang == "fa" else "seventeen-days"
@@ -113,6 +130,8 @@ def build(lang: str, do_epub=True, do_pdf=True):
             css = css_bundle(lang, tmp, False)
             cmd = ["pandoc", *files, *common, "--to", "epub3", "--split-level=1",
                    "--css", str(css), "-o", str(OUT / f"{name}.epub")]
+            if cover_path(lang):
+                cmd += ["--epub-cover-image", str(cover_path(lang))]
             for f in fonts(lang):
                 cmd += ["--epub-embed-font", str(f)]
             subprocess.run(cmd, check=True)
@@ -122,7 +141,7 @@ def build(lang: str, do_epub=True, do_pdf=True):
             html = tmp / "book.html"
             subprocess.run(["pandoc", *files, *common, "--to", "html5", "--standalone",
                             "--section-divs", "--reference-location=section",
-                            "--css", str(css), "-o", str(html)], check=True)
+                            "--css", str(css), *cover_html(lang, tmp), "-o", str(html)], check=True)
             try:
                 from weasyprint import HTML
             except ImportError:

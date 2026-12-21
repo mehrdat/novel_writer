@@ -2,3 +2,6 @@
 stories/*/06-books/**/*.pdf
 stories/*/06-books/text/
 stories/*/06-books/*.txt
+
+# generated context packs
+stories/*/05-packs/*.md

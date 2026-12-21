@@ -1,0 +1,1 @@
+# One phrase per line. check.py fails a scene that uses any of them.

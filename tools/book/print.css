@@ -19,3 +19,8 @@ nav#TOC ul ul { display: none; }
 h1 { break-before: page; string-set: chap content(text); margin-top: 28mm; }
 a { color: inherit; text-decoration: none; }
 .footnotes { break-before: auto; }
+
+/* full-bleed cover page; when a cover exists the generated title page is hidden */
+.cover-page { page: cover; break-after: page; width: 140mm; height: 210mm; margin: 0; padding: 0; }
+.cover-page img { display: block; width: 140mm; height: 210mm; object-fit: cover; }
+.cover-page ~ header#title-block-header { display: none; }
