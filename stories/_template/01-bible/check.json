@@ -1,0 +1,7 @@
+{
+  "max_sentence_words": 32,
+  "long_sentence_share": 0.15,
+  "max_paragraph_words": 140,
+  "min_dialogue_share": 0.0,
+  "max_tell_per_1000": 4
+}
